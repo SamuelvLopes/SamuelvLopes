@@ -286,7 +286,7 @@
   <main class="resume">
     <header>
       <h1>Samuel Lopes</h1>
-      <div class="headline">Software Engineer | SRE &amp; DevOps | Cloud | CI/CD | Kubernetes | AWS</div>
+      <div class="headline">Desenvolvedor Fullstack | DevOps | Cloud | IA Generativa</div>
       <div class="contact" aria-label="Contato">
         <span>Recife, Pernambuco, Brasil</span>
         <span>+55 81 98827-5380</span>
@@ -297,7 +297,7 @@
     </header>
 
     <p class="summary">
-      Engenheiro de Software com mais de 7 anos de experiência em desenvolvimento Full Stack e arquitetura de aplicações. Atuei em projetos para empresas como <strong>Itaú, Vivo, B3, Yamaha, Master, Sofisa e BRQ</strong>, trabalhando em ambientes corporativos críticos e de alta escala. Tenho experiência prática com PHP/Laravel, Node.js/TypeScript, APIs e integrações, além de AWS, Docker, Kubernetes, Linux, CI/CD, observabilidade e automação. Minha base como desenvolvedor me permite atuar em infraestrutura e confiabilidade entendendo também o comportamento e as necessidades da aplicação.
+      Engenheiro de Software com atuação profissional desde 2019 e aproximadamente sete anos de experiência em desenvolvimento Full Stack e arquitetura de aplicações. Atuei em projetos para empresas como <strong>Itaú, Vivo, B3, Yamaha, Master, Sofisa e BRQ</strong>, trabalhando em ambientes corporativos críticos e de alta escala. Tenho experiência prática com PHP/Laravel, Node.js/TypeScript, APIs e integrações, além de AWS, Docker, Kubernetes, Linux, CI/CD, observabilidade e automação. Minha base como desenvolvedor me permite atuar em infraestrutura e confiabilidade entendendo também o comportamento e as necessidades da aplicação.
     </p>
 
     <section aria-labelledby="skills">
@@ -307,6 +307,7 @@
         <div class="skill-row"><strong>Frontend</strong><span>Vue.js, Vue 3, React, React Native, Next.js, Ionic, Angular, JavaScript, HTML, CSS</span></div>
         <div class="skill-row"><strong>Cloud / DevOps</strong><span>AWS, Azure, GCP, Docker, Kubernetes, Helm, Rancher, Terraform, CI/CD, Linux</span></div>
         <div class="skill-row"><strong>Dados</strong><span>PostgreSQL, MySQL, MongoDB, Redis, Oracle</span></div>
+        <div class="skill-row"><strong>IA generativa</strong><span>ChatGPT, Codex, APIs de LLMs, agentes de IA, Prompt Engineering, Context Engineering</span></div>
         <div class="skill-row"><strong>Qualidade</strong><span>Cypress, Playwright, testes automatizados, code review, SonarQube</span></div>
         <div class="skill-row"><strong>Observabilidade</strong><span>Zabbix, Elastic, monitoramento, alertas, troubleshooting, incidentes</span></div>
       </div>
@@ -514,7 +515,7 @@
         var fimAttr = (el.dataset.fim || '').trim();
         var fim = fimAttr.toLowerCase() === 'atual' ? new Date() : parseMesAno(fimAttr);
         if (!fim) return;
-        el.textContent = formatDuracao(inicio, fim);
+        el.textContent = el.dataset.inicio + ' — ' + (fimAttr.toLowerCase() === 'atual' ? 'atual' : fimAttr) + ' · ' + formatDuracao(inicio, fim);
       });
     })();
   </script>
